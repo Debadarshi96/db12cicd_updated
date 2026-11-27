@@ -12,8 +12,8 @@ pipeline {
         stage('Clone Code') {
             steps {
                 git branch: 'main',
-                    credentialsId: 'github-creds',
-                    url: 'https://github.com/Dev664/db12cicd_updated'
+                    credentialsId: 'debgit',
+                    url: 'https://github.com/Debadarshi96/db12cicd_updated'
             }
         }
 
@@ -30,7 +30,7 @@ pipeline {
             steps {
                 withCredentials([
                     usernamePassword(
-                        credentialsId: 'dockerhub-creds',
+                        credentialsId: 'debdocker96',
                         usernameVariable: 'USER',
                         passwordVariable: 'PASS'
                     )
